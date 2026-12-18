@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.associations": {
+      "*.sql": "sql",
+      "*.cpp": "cpp"
+    },
+    "C_Cpp.default.cppStandard": "c++17"
+  }
+}

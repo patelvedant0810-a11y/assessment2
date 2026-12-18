@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" modified="2026-12-06T07:30:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+  <diagram id="kanban-board" name="Kanban Board">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="PEDAL POINT (M5-A1) - KANBAN USER STORIES BOARD" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#1a365d;" vertex="1" parent="1">
+          <mxGeometry x="250" y="20" width="600" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="col_todo" value="TO DO" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="320" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="us5" value="US-5: As an owner, I want to search bikes by category (City/Geared/Kids) to check instant availability." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;align=left;spacingLeft=8;" vertex="1" parent="col_todo">
+          <mxGeometry x="15" y="40" width="290" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="us6" value="US-6: As an owner, I want a monthly revenue summary grouped by bike type in MySQL." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;align=left;spacingLeft=8;" vertex="1" parent="col_todo">
+          <mxGeometry x="15" y="130" width="290" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="us7" value="US-7: As a staff member, I want atomic rental transactions with an auto-availability trigger." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;align=left;spacingLeft=8;" vertex="1" parent="col_todo">
+          <mxGeometry x="15" y="220" width="290" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="us8" value="US-8: As a visitor, I want a responsive Bootstrap 5 project showcase page on GitHub Pages." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;align=left;spacingLeft=8;" vertex="1" parent="col_todo">
+          <mxGeometry x="15" y="310" width="290" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="col_prog" value="IN PROGRESS" style="swimlane;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="410" y="70" width="320" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="us3" value="US-3: As a counter clerk, I want automatic late fee calculation and deposit refund on bike return." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;align=left;spacingLeft=8;" vertex="1" parent="col_prog">
+          <mxGeometry x="15" y="40" width="290" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="us4" value="US-4: As a counter clerk, I want file persistence (items.txt &amp; rentals.txt) so data survives restarts." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;align=left;spacingLeft=8;" vertex="1" parent="col_prog">
+          <mxGeometry x="15" y="130" width="290" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="col_done" value="DONE" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="780" y="70" width="320" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="us1" value="US-1: As an owner, I want polymorphic pricing rules (10% geared discount, 3rd day free for kids)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;align=left;spacingLeft=8;" vertex="1" parent="col_done">
+          <mxGeometry x="15" y="40" width="290" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="us2" value="US-2: As a counter clerk, I want validation blocking unavailable bikes, invalid phones, and max days." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;align=left;spacingLeft=8;" vertex="1" parent="col_done">
+          <mxGeometry x="15" y="130" width="290" height="75" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

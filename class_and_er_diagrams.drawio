@@ -1,0 +1,54 @@
+<mxfile host="app.diagrams.net" modified="2026-12-06T07:35:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+  <diagram id="class-diagram" name="Class Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bike_base" value="&lt;b&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt; Bike&lt;/b&gt;&lt;hr&gt;- code: int&lt;br&gt;- name: string&lt;br&gt;- rate: double&lt;br&gt;- deposit: double&lt;br&gt;- available: bool&lt;hr&gt;+ getters() / setters()&lt;br&gt;+ &lt;i&gt;charge(days: int): double = 0&lt;/i&gt;&lt;br&gt;+ show(): void" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="410" y="40" width="260" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="city_bike" value="&lt;b&gt;CityBike&lt;/b&gt;&lt;hr&gt;Rate: Rs.150 | Dep: Rs.500&lt;br&gt;Max: 7d | Late: Rs.300/d&lt;hr&gt;+ charge(days): double" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="120" y="310" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="geared_bike" value="&lt;b&gt;GearedBike&lt;/b&gt;&lt;hr&gt;Rate: Rs.250 (10% off 5+d)&lt;br&gt;Dep: Rs.1000 | Max: 10d | Late: 400&lt;hr&gt;+ charge(days): double" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="420" y="310" width="240" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="kids_bike" value="&lt;b&gt;KidsBike&lt;/b&gt;&lt;hr&gt;Rate: Rs.100 (3rd day free)&lt;br&gt;Dep: Rs.300 | Max: 7d | Late: 150&lt;hr&gt;+ charge(days): double" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="740" y="310" width="230" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="endArrow=block;endFill=0;endSize=12;html=1;exitX=0.5;exitY=0;entryX=0.2;entryY=1;" edge="1" parent="1" source="city_bike" target="bike_base">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="endArrow=block;endFill=0;endSize=12;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="geared_bike" target="bike_base">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="endArrow=block;endFill=0;endSize=12;html=1;exitX=0.5;exitY=0;entryX=0.8;entryY=1;" edge="1" parent="1" source="kids_bike" target="bike_base">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="er-diagram" name="ER Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tbl_cust" value="&lt;b&gt;customers&lt;/b&gt;&lt;hr&gt;PK customer_id INT AUTO_INCREMENT&lt;br&gt;name VARCHAR(100) NOT NULL&lt;br&gt;city VARCHAR(100) NOT NULL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="80" y="160" width="260" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_rent" value="&lt;b&gt;rentals&lt;/b&gt;&lt;hr&gt;PK rental_id INT AUTO_INCREMENT&lt;br&gt;FK customer_id INT NOT NULL&lt;br&gt;FK item_code INT NOT NULL&lt;br&gt;start_date DATE NOT NULL&lt;br&gt;days INT NOT NULL&lt;br&gt;amount DECIMAL(10,2) NOT NULL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="450" y="135" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_item" value="&lt;b&gt;items&lt;/b&gt;&lt;hr&gt;PK item_code INT&lt;br&gt;name VARCHAR(100) NOT NULL&lt;br&gt;type VARCHAR(50) NOT NULL&lt;br&gt;rate DECIMAL(10,2) NOT NULL&lt;br&gt;deposit DECIMAL(10,2) NOT NULL&lt;br&gt;available BOOLEAN NOT NULL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="820" y="135" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="rel1" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.4;" edge="1" parent="1" source="tbl_cust" target="tbl_rent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel2" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="tbl_item" target="tbl_rent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
